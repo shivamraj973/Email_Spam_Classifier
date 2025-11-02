@@ -1,0 +1,6 @@
+Email Text	                                           Expected	         Likely Output (Current Model)
+You’ve won a free iPhone! Click the link now!	       Spam	             Not Spam
+Meeting postponed to 5 PM. Please confirm.	           Not Spam	         Not Spam
+Earn $5000 per week working from home!	               Spam              Not Spam
+Get your order confirmation and tracking link.	       Not Spam	         Not Spam
+Limited-time offer! Buy 1 Get 1 Free on all shoes!	   Spam	             Not Spam
